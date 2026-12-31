@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Stephin Sebastian — web development, SQL and prompt engineering projects.">
+  <title>Stephin Sebastian | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">Y</span> Stephin Sebastian<span class="dot">.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact me ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+        <h1>Hi, I'm <span class="gradient-text">Stephin Sebastian.</span><br>I build thoughtful<br>digital experiences.</h1>
+        <p class="hero-lead">Aspiring developer exploring web design, databases and AI-powered workflows. I enjoy turning real-world problems into clear, useful solutions.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span>↗</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
+        <div class="hero-meta"><span>📍 Changanacherry, Kerala, India</span><span>✦ BSc Computer Science Student</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-window"><div class="window-top"><i></i><i></i><i></i><span>portfolio.js</span></div>
+          <pre><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Stephin Sebastian"</span>,
+  focus: [
+    <span class="code-green">"HTML & CSS"</span>,
+    <span class="code-green">"SQL"</span>,
+    <span class="code-green">"Prompt Engineering"</span>
+  ],
+  mindset: <span class="code-green">"Always learning"</span>
+};</pre>
+          <div class="code-footer"><span class="tiny-dot"></span> Building something meaningful</div>
+        </div>
+        <div class="float-tag tag-top">✳ Creative problem solver</div><div class="float-tag tag-bottom">{" "} &lt;/&gt; Learning by doing</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">who I am.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-intro"><p class="large-copy">I'm a curious learner who loves technology, creative thinking and solving practical problems.</p></div>
+        <div class="about-detail"><p>This portfolio brings together four projects that demonstrate my growing skills in semantic HTML, responsive CSS, SQL querying and structured AI prompting. Each project starts with a problem and focuses on a clear, usable solution.</p><p>I am pursuing BSc Computer Science at Assumption College Autonomous, Changanacherry. I am building a strong foundation in web development, databases and AI-assisted problem solving, and I enjoy learning by creating practical projects.</p></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills"><div class="container">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>Skills & <span class="gradient-text">tools.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-icon">⌘</span><h3>Web development</h3><p>Semantic HTML, accessible structure, CSS layouts and responsive design.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>Responsive UI</span></div></article>
+        <article class="skill-card"><span class="skill-icon">▤</span><h3>Databases</h3><p>Writing readable SQL queries to filter, sort and report useful data.</p><div class="chips"><span>SQL</span><span>Filtering</span><span>Sorting</span></div></article>
+        <article class="skill-card"><span class="skill-icon">✳</span><h3>AI prompting</h3><p>Designing clear prompts that turn unstructured notes into useful outputs.</p><div class="chips"><span>Prompt design</span><span>Summarization</span><span>AI workflows</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects built to <span class="gradient-text">solve problems.</span></h2><p class="section-sub">A collection of practical exercises and solutions.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-top"><span class="project-number">01</span><span class="project-type">HTML / ACCESSIBILITY</span></div><div class="project-visual visual-html"><span>〈article〉</span><span>Recipe details</span><span>〈/article〉</span></div><h3>Accessible Cooking Blog</h3><p>Replaced generic containers with semantic HTML so recipes are easier for screen readers and search engines to understand.</p><div class="project-bottom"><div class="chips"><span>HTML5</span><span>SEO</span><span>A11y</span></div><a href="https://github.com/stephinsebastian444-SS/cooking-blog" aria-label="View Accessible Cooking Blog project">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">02</span><span class="project-type">CSS / RESPONSIVE</span></div><div class="project-visual visual-css"><div class="mini-price"><b>Basic</b><strong>₹499</strong></div><div class="mini-price featured"><b>Pro</b><strong>₹999</strong></div><div class="mini-price"><b>Team</b><strong>₹1499</strong></div></div><h3>Responsive Pricing Cards</h3><p>Created equal-height pricing cards that adapt smoothly to small screens without horizontal overflow.</p><div class="project-bottom"><div class="chips"><span>CSS Grid</span><span>Flexbox</span><span>Mobile-first</span></div><a href="https://github.com/stephinsebastian444-SS/responsive-pricing-cards">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">03</span><span class="project-type">SQL / DATA</span></div><div class="project-visual visual-sql"><span>SELECT</span><span class="sql-indent">product_name, stock</span><span>FROM products</span><span class="sql-indent">WHERE stock &lt; reorder_level;</span></div><h3>Low Stock Alert Query</h3><p>Finds active products below their reorder threshold and sorts the most urgent restocking needs first.</p><div class="project-bottom"><div class="chips"><span>SQL</span><span>WHERE</span><span>ORDER BY</span></div><a href="https://github.com/stephinsebastian444-SS/low-stock-sql-report">View query ↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">04</span><span class="project-type">PROMPT ENGINEERING / AI</span></div><div class="project-visual visual-ai"><div class="ai-pill">DECISIONS <b>03</b></div><div class="ai-pill">OPEN QUESTIONS <b>02</b></div><div class="ai-pill">ACTION ITEMS <b>05</b></div></div><h3>Structured Meeting Summaries</h3><p>A reusable prompt that separates decisions, unresolved questions and assigned tasks into concise sections.</p><div class="project-bottom"><div class="chips"><span>Prompting</span><span>Summarization</span></div><a href="https://github.com/stephinsebastian444-SS/meeting-notes-prompt">View prompt ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div><p class="eyebrow">04 / LET'S CONNECT</p><h2>Have a project or<br>an opportunity?</h2><p>I'd be happy to connect, learn and collaborate.</p></div><a class="button primary" href="mailto:stephinsebastian.444@gmail.com">stephinsebastian.444@gmail.com ↗</a></div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">Y</span> Stephin Sebastian<span class="dot">.</span></a><p>Designed & built with curiosity. © <span id="year"></span> Stephin Sebastian</p><a href="https://github.com/stephinsebastian444-SS" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
